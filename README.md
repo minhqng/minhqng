@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"The educated differ from the uneducated as much as the living differ from the dead."</i>
+    <i>"Be brave to stand for what you believe in even if you stand alone."</i>
   </h4>
   <p align="center">
-    <b>Aristotle</b>
+    <b>Roy T. Bennett</b>
   </p>
 </div>
