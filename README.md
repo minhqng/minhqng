@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"Before software can be reusable it first has to be usable."</i>
+    <i>"Time stays long enough for anyone who will use it."</i>
   </h4>
   <p align="center">
-    <b>Ralph Johnson</b>
+    <b>Leonardo da Vinci</b>
   </p>
 </div>
