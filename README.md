@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"Time stays long enough for anyone who will use it."</i>
+    <i>"If you hang out with chickens, you're going to cluck and if you hang out with eagles, you're going to fly."</i>
   </h4>
   <p align="center">
-    <b>Leonardo da Vinci</b>
+    <b>Steve Maraboli</b>
   </p>
 </div>
