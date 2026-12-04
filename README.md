@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"Measuring programming progress by lines of code is like measuring aircraft building progress by weight."</i>
+    <i>"Give credit where credit is due: simply said, if you want loyalty and best effort, you must be thoughtful."</i>
   </h4>
   <p align="center">
-    <b>Bill Gates</b>
+    <b>Estee Lauder</b>
   </p>
 </div>
