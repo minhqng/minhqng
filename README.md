@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"Give credit where credit is due: simply said, if you want loyalty and best effort, you must be thoughtful."</i>
+    <i>"If you genuinely want something, don't wait for it - teach yourself."</i>
   </h4>
   <p align="center">
-    <b>Estee Lauder</b>
+    <b>Gurbaksh Chahal</b>
   </p>
 </div>
