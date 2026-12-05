@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"If you genuinely want something, don't wait for it - teach yourself."</i>
+    <i>"The more tranquil a man becomes, the greater is his success, his influence, his power for good. Calmness of mind is one of the beautiful jewels of wisdom."</i>
   </h4>
   <p align="center">
-    <b>Gurbaksh Chahal</b>
+    <b>James Allen</b>
   </p>
 </div>
