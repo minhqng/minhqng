@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"When you are able to employ your will always for constructive purposes, you become the controller of your destiny."</i>
+    <i>"Do not follow the ideas of others, but learn to listen to the voice within yourself."</i>
   </h4>
   <p align="center">
-    <b>Paramahansa Yogananda</b>
+    <b>Dogen</b>
   </p>
 </div>
