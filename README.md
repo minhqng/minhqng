@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"The more tranquil a man becomes, the greater is his success, his influence, his power for good. Calmness of mind is one of the beautiful jewels of wisdom."</i>
+    <i>"When you are able to employ your will always for constructive purposes, you become the controller of your destiny."</i>
   </h4>
   <p align="center">
-    <b>James Allen</b>
+    <b>Paramahansa Yogananda</b>
   </p>
 </div>
