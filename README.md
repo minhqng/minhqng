@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"Do not follow the ideas of others, but learn to listen to the voice within yourself."</i>
+    <i>"The quality of your life is determined by the quality of your thoughts."</i>
   </h4>
   <p align="center">
-    <b>Dogen</b>
+    <b>Unknown</b>
   </p>
 </div>
