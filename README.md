@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"The quality of your life is determined by the quality of your thoughts."</i>
+    <i>"Every great developer you know got there by solving problems they were unqualified to solve until they actually did it."</i>
   </h4>
   <p align="center">
-    <b>Unknown</b>
+    <b>Patrick McKenzie</b>
   </p>
 </div>
