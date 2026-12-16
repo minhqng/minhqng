@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"If debugging is the process of removing software bugs, then programming must be the process of putting them in."</i>
+    <i>"The best way to find yourself is to lose yourself in the service of others."</i>
   </h4>
   <p align="center">
-    <b>Edsger Dijkstra</b>
+    <b>Mahatma Gandhi</b>
   </p>
 </div>
