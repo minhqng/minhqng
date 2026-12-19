@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"The first half of life is devoted to forming a healthy ego, the second half is going inward and letting go of it."</i>
+    <i>"Perfection is achieved not when there is nothing more to add, but when there is nothing left to take away."</i>
   </h4>
   <p align="center">
-    <b>Carl Jung</b>
+    <b>Antoine de Saint-Exupéry</b>
   </p>
 </div>
