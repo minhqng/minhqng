@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"Everyone has oceans to fly, if they have the heart to do it. Is it reckless? Maybe. But what do dreams know of boundaries."</i>
+    <i>"Quiet people have the loudest minds."</i>
   </h4>
   <p align="center">
-    <b>Amelia Earhart</b>
+    <b>Stephen Hawking</b>
   </p>
 </div>
