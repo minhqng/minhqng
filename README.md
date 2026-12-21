@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"Quiet people have the loudest minds."</i>
+    <i>"Being ignorant is not so much a shame, as being unwilling to learn."</i>
   </h4>
   <p align="center">
-    <b>Stephen Hawking</b>
+    <b>Benjamin Franklin</b>
   </p>
 </div>
