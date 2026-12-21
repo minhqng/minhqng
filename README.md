@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"Being ignorant is not so much a shame, as being unwilling to learn."</i>
+    <i>"Our attitude toward life determines life's attitude towards us."</i>
   </h4>
   <p align="center">
-    <b>Benjamin Franklin</b>
+    <b>Earl Nightingale</b>
   </p>
 </div>
