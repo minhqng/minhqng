@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"Our attitude toward life determines life's attitude towards us."</i>
+    <i>"A leader leads by example, not by force."</i>
   </h4>
   <p align="center">
-    <b>Earl Nightingale</b>
+    <b>Sun Tzu</b>
   </p>
 </div>
