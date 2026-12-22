@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"A leader leads by example, not by force."</i>
+    <i>"To live is the rarest thing in the world. Most people exist, that is all."</i>
   </h4>
   <p align="center">
-    <b>Sun Tzu</b>
+    <b>Oscar Wilde</b>
   </p>
 </div>
