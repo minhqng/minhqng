@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"Measuring programming progress by lines of code is like measuring aircraft building progress by weight."</i>
+    <i>"Decide whether or not the goal is worth the risks involved. If it is, stop worrying."</i>
   </h4>
   <p align="center">
-    <b>Bill Gates</b>
+    <b>Amelia Earhart</b>
   </p>
 </div>
