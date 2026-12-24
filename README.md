@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"Our deeds determine us, as much as we determine our deeds."</i>
+    <i>"The hardest arithmetic to master is that which enables us to count our blessings."</i>
   </h4>
   <p align="center">
-    <b>George Eliot</b>
+    <b>Eric Hoffer</b>
   </p>
 </div>
