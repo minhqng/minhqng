@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"Decide whether or not the goal is worth the risks involved. If it is, stop worrying."</i>
+    <i>"Our deeds determine us, as much as we determine our deeds."</i>
   </h4>
   <p align="center">
-    <b>Amelia Earhart</b>
+    <b>George Eliot</b>
   </p>
 </div>
