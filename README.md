@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"The hardest arithmetic to master is that which enables us to count our blessings."</i>
+    <i>"Everybody's life is either rewarding or an example."</i>
   </h4>
   <p align="center">
-    <b>Eric Hoffer</b>
+    <b>Tony Robbins</b>
   </p>
 </div>
