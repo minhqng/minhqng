@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"Difficulties strengthen the mind, as labor does the body."</i>
+    <i>"Good code is its own best documentation."</i>
   </h4>
   <p align="center">
-    <b>Seneca</b>
+    <b>Steve McConnell</b>
   </p>
 </div>
