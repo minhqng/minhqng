@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"A memory is a beautiful thing, it's almost a desire that you miss."</i>
+    <i>"Judge a man by his questions rather than his answers."</i>
   </h4>
   <p align="center">
-    <b>Gustave Flaubert</b>
+    <b>Voltaire</b>
   </p>
 </div>
