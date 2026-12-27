@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"Good code is its own best documentation."</i>
+    <i>"A memory is a beautiful thing, it's almost a desire that you miss."</i>
   </h4>
   <p align="center">
-    <b>Steve McConnell</b>
+    <b>Gustave Flaubert</b>
   </p>
 </div>
