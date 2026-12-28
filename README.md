@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"Realize deeply that the present moment is all you ever have."</i>
+    <i>"Understanding that rests in what it does not understand is the finest."</i>
   </h4>
   <p align="center">
-    <b>Eckhart Tolle</b>
+    <b>Zhuangzi</b>
   </p>
 </div>
