@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"Judge a man by his questions rather than his answers."</i>
+    <i>"Realize deeply that the present moment is all you ever have."</i>
   </h4>
   <p align="center">
-    <b>Voltaire</b>
+    <b>Eckhart Tolle</b>
   </p>
 </div>
