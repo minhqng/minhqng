@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"Understanding that rests in what it does not understand is the finest."</i>
+    <i>"Don't ever be afraid to put yourself in a lesser position so that you can learn something from someone who knows more."</i>
   </h4>
   <p align="center">
-    <b>Zhuangzi</b>
+    <b>Steve Harvey</b>
   </p>
 </div>
