@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"Don't ever be afraid to put yourself in a lesser position so that you can learn something from someone who knows more."</i>
+    <i>"Programs must be written for people to read, and only incidentally for machines to execute."</i>
   </h4>
   <p align="center">
-    <b>Steve Harvey</b>
+    <b>Harold Abelson</b>
   </p>
 </div>
