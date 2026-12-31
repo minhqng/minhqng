@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"Measuring programming progress by lines of code is like measuring aircraft building progress by weight."</i>
+    <i>"If you want the best the world has to offer, offer the world your best."</i>
   </h4>
   <p align="center">
-    <b>Bill Gates</b>
+    <b>Neale Donald Walsch</b>
   </p>
 </div>
