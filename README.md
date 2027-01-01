@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"A minute's success pays the failure of years."</i>
+    <i>"20 percent of your activities will account for 80 percent of your results."</i>
   </h4>
   <p align="center">
-    <b>Robert Browning</b>
+    <b>Brian Tracy</b>
   </p>
 </div>
