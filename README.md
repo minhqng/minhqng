@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"If you want the best the world has to offer, offer the world your best."</i>
+    <i>"A minute's success pays the failure of years."</i>
   </h4>
   <p align="center">
-    <b>Neale Donald Walsch</b>
+    <b>Robert Browning</b>
   </p>
 </div>
