@@ -30,9 +30,9 @@
 <br><br>
 <div align="center">
   <h4 align="center">
-    <i>"20 percent of your activities will account for 80 percent of your results."</i>
+    <i>"Simplicity is the soul of efficiency."</i>
   </h4>
   <p align="center">
-    <b>Brian Tracy</b>
+    <b>Austin Freeman</b>
   </p>
 </div>
